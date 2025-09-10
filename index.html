@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>CosmoPath | Explore the Universe</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: system-ui, sans-serif;
+      background: #0b0d17;
+      color: #fff;
+      line-height: 1.6;
+      text-align: center;
+    }
+    header {
+      background: #111322;
+      padding: 20px 0;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+      color: #6bc9ff;
+    }
+    nav a {
+      margin: 0 15px;
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #6bc9ff;
+    }
+    .hero {
+      padding: 40px 20px;
+    }
+    .hero h2 {
+      font-size: 1.8rem;
+      margin-bottom: 10px;
+      color: #ffd166;
+    }
+    .card {
+      max-width: 700px;
+      background: #1a1c29;
+      margin: 20px auto;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+      text-align: left;
+    }
+    footer {
+      margin-top: 30px;
+      padding: 15px;
+      background: #111322;
+      font-size: 0.9rem;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🌌 CosmoPath</h1>
+    <nav>
+      <a href="#learn">Learn</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Explore the Universe, One Page at a Time ✨</h2>
+    <p>CosmoPath is your beginner-friendly guide to space — simple lessons, beautiful images, and a love for the cosmos.</p>
+  </section>
+
+  <section id="learn" class="card">
+    <h3>🔭 Learn Astronomy</h3>
+    <p>Start with basics:</p>
+    <ul>
+      <li>☀ Solar System – Planets, Moons, Asteroids</li>
+      <li>⭐ Stars & Constellations – Lifecycles, Types</li>
+      <li>🌌 Galaxies – The Milky Way & Beyond</li>
+      <li>🛰 Space Missions – JWST, ISRO, NASA</li>
+    </ul>
+  </section>
+
+  <section id="gallery" class="card">
+    <h3>🖼 Space Gallery</h3>
+    <p>Coming soon: JWST and NASA image gallery with captions and credits.</p>
+  </section>
+
+  <section id="contact" class="card">
+    <h3>📩 Contact</h3>
+    <p>Have ideas or questions? Reach out:</p>
+    <p>Email: <a href="mailto:yourname@example.com" style="color:#6bc9ff;">yourname@example.com</a></p>
+    <p>Or share your thoughts in this <a href="YOUR_GOOGLE_FORM_LINK" target="_blank" style="color:#6bc9ff;">Google Form</a>.</p>
+  </section>
+
+  <footer>
+    <small>© <span id="y"></span> CosmoPath | Made with 💙 for space lovers</small>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear()
+  </script>
+</body>
+</html>
